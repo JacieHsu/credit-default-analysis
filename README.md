@@ -65,7 +65,7 @@ Every approved loan that defaults is a direct loss for the lender. This project 
 
 - Applicants aged **20–29** default at **11.5%**, compared with **4.9%** for those aged 60+.
 - The decline is nearly continuous across ages, not a step change ([detail chart](images/03_default_by_age_detail.png)).
-- The age effect persists within each major income type, so it is not simply explained by older applicants being pensioners.
+- The age effect persists within each major income type, so it is not simply explained by older applicants being pensioners (verified with a SQL window function, `RANK() OVER (PARTITION BY ...)`).
 
 ### 3. Working applicants have the highest default rate
 ![Default rate by income type](images/01_default_by_income_type.png)
